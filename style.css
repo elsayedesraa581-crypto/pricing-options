@@ -1,0 +1,103 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#fff;
+}
+
+
+.pricing{
+    width:80%;
+    margin:70px auto;
+    text-align:center;
+}
+
+
+h1{
+    font-size:35px;
+    font-weight:300;
+    color:#444;
+}
+
+
+.line{
+    width:45px;
+    height:2px;
+    background:#ff8c35;
+    margin:20px auto;
+}
+
+
+p{
+    color:#aaa;
+    font-size:13px;
+    margin-bottom:50px;
+}
+
+
+/* بدون flex */
+.card{
+    display:inline-block;
+    vertical-align:top;
+    width:30%;
+    margin:0 1%;
+    background:white;
+    text-align:center;
+    border:1px solid #eee;
+}
+
+
+.head{
+    background:#333;
+    color:white;
+    padding:18px;
+}
+
+
+.price{
+    background:#333;
+    color:white;
+    padding:20px;
+    border-bottom:3px solid #ff8c35;
+}
+
+
+.price h2{
+    font-size:45px;
+}
+
+
+.price span{
+    font-size:12px;
+    color:#ccc;
+}
+
+
+.orange{
+    background:#ff8c35;
+    color:white;
+    padding:10px;
+    font-size:12px;
+}
+
+
+ul{
+    list-style:none;
+}
+
+
+li{
+    padding:15px;
+    color:#aaa;
+    font-size:12px;
+    border-bottom:1px solid #eee;
+}
+
+
+.popular{
+    margin-top:-20px;
+}
